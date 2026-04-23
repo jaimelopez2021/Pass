@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeFamily Pass</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Generador de Claves</h1>
+        
+        <input type="text" id="passwordDisplay" readonly placeholder="Tu Clave Aparecerá Aquí">
+        
+        <div class="slider-container">
+            <label for="lengthSlider">Longitud: <span id="lengthValue">16</span></label>
+            <input type="range" id="lengthSlider" min="8" max="32" value="16">
+        </div>
+
+        <button id="generateBtn" class="primary-btn">Generar Nueva Clave</button>
+        <button id="copyBtn" class="secondary-btn">Copiar al Portapapeles</button>
+
+        <div class="control-group">
+            <button id="clearBtn" class="danger-btn">Borrar</button>
+            <button id="resetBtn" class="reset-btn">Reiniciar</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
